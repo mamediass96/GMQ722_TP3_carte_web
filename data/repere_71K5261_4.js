@@ -1,0 +1,1 @@
+var json_repere_71K5261_4 = {"type":"FeatureCollection","name":"repere_71K5261_4","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"nom":"71K5261","E":192787.112,"N":5027793.253},"geometry":{"type":"Point","coordinates":[-71.930297673058959,45.38113252678211]}}]}
