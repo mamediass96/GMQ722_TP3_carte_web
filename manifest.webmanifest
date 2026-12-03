@@ -1,0 +1,17 @@
+{
+  "name": "Carte web des relevés QField – Maison des étudiants (UdeS)",
+  "short_name": "Carte TP3",
+  "description": "Relevés GNSS réalisés avec QField le 30 novembre 2026 autour de la Maison des étudiants, Université de Sherbrooke (GMQ722, TP3).",
+  "lang": "fr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#ffffff",
+  "theme_color": "#00693e",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
